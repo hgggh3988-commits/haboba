@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Habouba♥✨</title>
+<style>
+*{margin:0;box-sizing:border-box;font-family:Tahoma,sans-serif}
+body{background:#160a14;color:#fff;min-height:100vh;display:flex;align-items:center;justify-content:center}
+.card{text-align:center;padding:40px 28px;background:#ffffff10;border:1px solid #ec489966;border-radius:24px;max-width:90vw;box-shadow:0 0 40px #ec489940}
+.emoji{font-size:64px;animation:float 3s ease-in-out infinite}
+@keyframes float{50%{transform:translateY(-14px)}}
+h1{font-size:54px;margin:14px 0 2px;background:linear-gradient(90deg,#ec4899,#f43f5e,#fb923c);-webkit-background-clip:text;color:transparent}
+.sub{color:#f9a8d4;margin-bottom:20px}
+p{line-height:1.9;color:#fce7f3}
+button{margin-top:24px;background:linear-gradient(90deg,#ec4899,#f43f5e);color:#fff;border:0;padding:14px 34px;font-size:17px;border-radius:999px;cursor:pointer}
+audio{margin-top:22px;width:100%}
+#msg{margin-top:18px;color:#fda4af;font-size:19px;min-height:28px}
+</style>
+</head>
+<body>
+<div class="card">
+<div class="emoji">🌸</div>
+<h1>حبوبه👀</h1>
+<div class="sub">حبيبة 💗</div>
+<p>بصي مش بعرف اتكلم كتير بصراحه بس عامة من معرفتي ليكي الفترة الصغيره دي انتي بنت جميلة و حلوه اوي بجد و مشوتفميش بس بكلامك و اخلاقك و شخصيتك انتي جمليه بجد ربنا يحميكي يارب و يبعد عنك كل شر ليكي </p>
+<button onclick="go()">open🎀</button>
+<div id="msg"></div>
+<audio controls src="song.mp3"></audio>
+</div>
+<script>
+const m=['ابغي اقولك ان شهد بتحبك اوي و ده باين جدا من طريقتها و كلامها عليكي وانا بتمنا ليكو تكونو كويسين دايما مع بعض و ربنا يديمكو لبعض دايما يارب و يحفظكم♥✨'];let n=0;
+function go(){msg.textContent=m[n++%m.length]}
+</script>
+</body>
+</html>
